@@ -1,0 +1,16 @@
+Richtung,Alt_Stufe,Neu_Stufe,Uebergang,Bebaute_Parzellen,Davon_in_Bauzone
+In Gemeinde-Vorlage unterschätzt (neu: erheblich / rot),mittel,erheblich,mittel → erheblich,1,1
+In Gemeinde-Vorlage unterschätzt (neu: mittel / gering / Rest),gering,mittel,gering → mittel,27,26
+In Gemeinde-Vorlage unterschätzt (neu: mittel / gering / Rest),nicht gefährdet,mittel,nicht gefährdet → mittel,24,21
+In Gemeinde-Vorlage unterschätzt (neu: mittel / gering / Rest),nicht gefährdet,Restgefährdung,nicht gefährdet → Restgefährdung,20,19
+In Gemeinde-Vorlage unterschätzt (neu: mittel / gering / Rest),nicht gefährdet,gering,nicht gefährdet → gering,18,17
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),mittel,nicht gefährdet,mittel → nicht gefährdet,59,57
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),gering,nicht gefährdet,gering → nicht gefährdet,28,25
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),mittel,gering,mittel → gering,24,23
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),gering,Restgefährdung,gering → Restgefährdung,9,9
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),mittel,Restgefährdung,mittel → Restgefährdung,8,8
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),erheblich,gering,erheblich → gering,2,2
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),erheblich,mittel,erheblich → mittel,2,2
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),erheblich,Restgefährdung,erheblich → Restgefährdung,1,1
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),gering,Gefahrenhinweis,gering → Gefahrenhinweis,1,0
+Irrtümlich zu hoch belastet (Gemeinde-Vorlage zu streng),mittel,Gefahrenhinweis,mittel → Gefahrenhinweis,1,0

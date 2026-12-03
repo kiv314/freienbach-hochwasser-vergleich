@@ -1,0 +1,4 @@
+Methode,Bebaute_Parzellen_Total,Falsch_zu_hoch_Alt_gt_Neu,Hochgestuft_Neu_gt_Alt,Neu_auf_erheblich_rot,Mittel_zu_gering_oder_Rest,Mittel_zu_0,Gruetzen_Alt_zu_hoch,Gruetzen_Neu_auf_rot
+A) Parzellen-Max >= 5 m² (inkl. Bachrandstreifen),2548,92,172,3,33,29,45,1
+"B) Relevante Parzellenfläche (>= 25 m² & >= 5 %, ohne Splitter-Hochstufung)",2548,135,90,1,32,60,52,0
+C) Direkt am Gebäudegrundriss (>= 1 m²),2548,142,90,1,48,39,52,0

@@ -1,0 +1,16 @@
+Richtung,Alt_Stufe,Neu_Stufe,Uebergang,Bebaute_Parzellen,Davon_in_Bauzone,Gebaeude_direkt
+Falsch zu hoch (Alt > Neu),mittel,nicht gefährdet,mittel → nicht gefährdet,29,29,39
+Falsch zu hoch (Alt > Neu),mittel,gering,mittel → gering,25,25,34
+Falsch zu hoch (Alt > Neu),gering,nicht gefährdet,gering → nicht gefährdet,21,19,38
+Falsch zu hoch (Alt > Neu),mittel,Restgefährdung,mittel → Restgefährdung,8,8,14
+Falsch zu hoch (Alt > Neu),gering,Restgefährdung,gering → Restgefährdung,7,7,17
+Falsch zu hoch (Alt > Neu),erheblich,mittel,erheblich → mittel,2,1,0
+Hochgestuft (Neu > Alt),nicht gefährdet,mittel,nicht gefährdet → mittel,59,52,19
+Hochgestuft (Neu > Alt),gering,mittel,gering → mittel,47,45,8
+Hochgestuft (Neu > Alt),nicht gefährdet,gering,nicht gefährdet → gering,33,31,21
+Hochgestuft (Neu > Alt),nicht gefährdet,Restgefährdung,nicht gefährdet → Restgefährdung,30,29,41
+Hochgestuft (Neu > Alt),mittel,erheblich,mittel → erheblich,3,3,1
+Unverändert,mittel,mittel,mittel → mittel,237,193,128
+Unverändert,erheblich,erheblich,erheblich → erheblich,134,95,11
+Unverändert,gering,gering,gering → gering,88,73,93
+Unverändert,nicht gefährdet,Gefahrenhinweis,nicht gefährdet → Gefahrenhinweis,37,3,14

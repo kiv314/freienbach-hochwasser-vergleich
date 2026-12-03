@@ -1,0 +1,4 @@
+nummer,ortschaft,flurname,adressen,zone_name,parzelle_area_m2,geb_flaeche_m2,alt_stufe,alt_rot_m2,neu_rot_m2,neu_rot_pct,neu_geb_rot_m2,neu_geb_stufe,nur_randstreifen_rot
+2423,Freienbach,Langacher,Schwerzistrasse 36,Industriezone 1,3549.4,1144.8,mittel,2.6,93.1,2.62,0.0,mittel,True
+2771,Bäch SZ,Bäch,,Wohnzone W2,381.9,31.0,mittel,0.0,54.3,14.22,2.9,erheblich,False
+1298,Freienbach,Grützen,Luziaweg 3,Wohnzone W4,1185.2,304.0,mittel,3.7,6.3,0.53,0.0,nicht gefährdet,True
