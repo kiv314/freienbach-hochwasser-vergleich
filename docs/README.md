@@ -4,7 +4,7 @@ Dieser Unterordner (`docs/`) enthält die vollständige, eigenständig lauffähi
 
 ## Inhalt
 
-- [`index.html`](./index.html) – Interaktive Web-Karte (Leaflet / swisstopo Schwarz-Weiss & Luftbild, Startausschnitt Grützen, Fehlbelastete Bauzonen-Parzellen, Gemeinde-Vorlage GV 11.12.2026, hypothetischer Alternativvorschlag, kantonale Naturgefahrenkarten Alt 2018 vs. Neu 12/2025 sowie Parzellen-Statistik mit Balkendiagramm).
+- [`index.html`](./index.html) – Interaktive Web-Karte (Leaflet / swisstopo Schwarz-Weiss & Luftbild, Startausschnitt Grützen, Fehlbelastete Bauzonen-Parzellen, Gemeinde-Vorlage GV 11.12.2026, hypothetischer Alternativvorschlag, kantonale Naturgefahrenkarten Stand 2013 vs. Nachführung 2020/2021 sowie Parzellen-Statistik mit Balkendiagramm).
 - [`.nojekyll`](./.nojekyll) – Deaktiviert Jekyll-Verarbeitung auf GitHub Pages.
 - [`grafiken/`](./grafiken) – 6 hochauflösende Übersichtskarten und Diagramme (`01_…` bis `06_…png`).
 - [`daten/`](./daten) – Auswertungs- und Parzellentabellen im CSV-Format (inkl. ÖREB-Fehlbelastung, Übergangsmatrizen, Quartiervergleich).
@@ -27,8 +27,8 @@ Dieser Unterordner (`docs/`) enthält die vollständige, eigenständig lauffähi
 
 ## Quellen & Lizenzhinweis
 
-- **Gefahrenkarten (Alt 2018 & Neu 04.12.2025):** Amt für Wald und Natur (AWN), Kanton Schwyz (`Open Data-Lizenz Kanton SZ v2018-12-05`; neu via `geodienste.ch`).
-- **Gemeinde-Vorlage:** Synoptische Darstellung Gefahrenkarte/-zonen Freienbach (R+K, Stand 2019/2020, GV 11.12.2026).
+- **Gefahrenkarten (alt: Stand 20.12.2013; aktuell: Nachführung 2020/2021, Abruf 04.12.2026 via `geodienste.ch`):** Amt für Wald und Natur (AWN), Kanton Schwyz (`Open Data-Lizenz Kanton SZ v2018-12-05`).
+- **Gemeinde-Vorlage:** Gemeinde Freienbach, Synoptische Darstellung Gefahrenkarte/-zonen (R+K, Stand 2019/2020, GV 11.12.2026).
 - **Kataster & Nutzungsplanung:** Amt für Geoinformation, Kanton Schwyz (`map.geo.sz.ch`).
 - **Basemaps & Gemeindegrenze:** `© swisstopo`.
 - **Bearbeitung & Auswertung:** Eigene Modifikation/Auswertung (Weitergabe unter Open Data-Lizenz Kanton SZ).

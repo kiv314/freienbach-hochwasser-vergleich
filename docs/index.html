@@ -4,7 +4,7 @@
     
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
     <title>Freienbach SZ – Gefahrenzonen &amp; Hochwasser-Vergleich (GV 11.12.2026)</title>
-    <meta name="description" content="Interaktive Web-Karte zum Vergleich der Gefahrenzonen-Vorlage Gemeinde Freienbach (GV 11.12.2026) mit der kantonalen Naturgefahrenkarte (Alt 2018 vs. Neu 12/2025)." />
+    <meta name="description" content="Interaktive Web-Karte zum Vergleich der Gefahrenzonen-Vorlage Gemeinde Freienbach (GV 11.12.2026) mit der kantonalen Naturgefahrenkarte (Stand 2013 vs. Nachführung 2020/2021)." />
     <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -19,7 +19,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_139072beb3422f8a5b9179a40d3acf02 {
+                #map_6c0c3f43f15986c291378442e9db57ad {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -399,7 +399,7 @@
       .fb-modal {
         background: #ffffff;
         border-radius: 12px;
-        max-width: 720px;
+        max-width: 780px;
         width: 100%;
         max-height: 88vh;
         overflow-y: auto;
@@ -408,6 +408,9 @@
         color: #1e293b;
       }
       .fb-modal-hdr {
+        position: sticky;
+        top: 0;
+        z-index: 2;
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -448,6 +451,60 @@
       }
       .fb-bar-fill { height: 100%; border-radius: 4px; }
       .fb-bar-val { font-weight: 700; text-align: right; color: #0f172a; white-space: nowrap; }
+      .fb-stat-intro {
+        font-size: 11.5px;
+        line-height: 1.42;
+        color: #334155;
+        margin-bottom: 8px;
+      }
+      .fb-quote-tbl {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 11.5px;
+        margin-bottom: 10px;
+      }
+      .fb-quote-tbl th {
+        background: #f1f5f9;
+        color: #0f2c4c;
+        font-weight: 800;
+        text-align: right;
+        padding: 6px 8px;
+        border-bottom: 2px solid #cbd5e1;
+      }
+      .fb-quote-tbl th:first-child { text-align: left; }
+      .fb-quote-tbl td {
+        padding: 5px 8px;
+        border-bottom: 1px solid #e2e8f0;
+        text-align: right;
+        color: #1e293b;
+      }
+      .fb-quote-tbl td:first-child { text-align: left; font-weight: 600; }
+      .fb-quote-tbl tr.fb-row-hl td {
+        background: #fef9c3;
+        font-weight: 800;
+        color: #0f172a;
+        border-top: 1.5px solid #eab308;
+        border-bottom: 1.5px solid #eab308;
+      }
+      .fb-pct-badge {
+        display: inline-block;
+        padding: 1px 6px;
+        border-radius: 4px;
+        background: #fee2e2;
+        color: #991b1b;
+        font-weight: 800;
+      }
+      .fb-fazit-box {
+        margin-top: 10px;
+        padding: 10px 12px;
+        background: #fef2f2;
+        border: 2px solid #dc2626;
+        border-radius: 8px;
+        font-size: 12px;
+        line-height: 1.45;
+        color: #7f1d1d;
+        font-weight: 700;
+      }
       .fb-legend {
         position: fixed;
         bottom: 18px;
@@ -546,7 +603,7 @@
               <button type="button" class="fb-sub-btn" id="fehlKompBtn" onclick="setFehlSub('komplett')">Komplett</button>
             </div>
             <div class="fb-hint-compact">
-              <b>Komplett:</b> zeigt zusätzlich Grundstücke, die gemäss Stand 12/2025 <b>falsch nicht</b> (orange) oder <b>falsch zu tief</b> (dunkelrot) eingestuft sind.
+              <b>Komplett:</b> zeigt zusätzlich Grundstücke, die gemäss Nachführung 2020/2021 <b>falsch nicht</b> (orange) oder <b>falsch zu tief</b> (dunkelrot) eingestuft sind.
             </div>
             <button type="button" class="fb-inline-stats-btn" onclick="event.stopPropagation(); toggleStats(true);" title="Balkendiagramm &amp; Übersicht der fehlbelasteten Parzellen öffnen">
               <span>📊 Statistik: Anzahl fehlbelasteter Parzellen</span>
@@ -561,7 +618,7 @@
 
           <div class="fb-mode-card" id="cardHypo" onclick="setParcelMode('hypo')">
             <div class="fb-mode-title"><span>Hypothetischer Alternativvorschlag</span></div>
-            <div class="fb-mode-sub">Alle Zonen – Basis 12/2025 (nur gering / mittel / erheblich)</div>
+            <div class="fb-mode-sub">Alle Zonen – Basis Nachführung 2020/2021 (nur gering / mittel / erheblich)</div>
             <div class="fb-sub-switch" onclick="event.stopPropagation()">
               <button type="button" class="fb-sub-btn active" id="hypoDownBtn" onclick="setHypoSub('down')">Nur abstufen (keine Erhöhung)</button>
               <button type="button" class="fb-sub-btn" id="hypoBothBtn" onclick="setHypoSub('both')">Komplett neu (inkl. Erhöhung)</button>
@@ -579,7 +636,7 @@
         <div class="fb-section">
           <div class="fb-kanton-box">
             <div class="fb-kanton-title">Unterschied alter und neuer kantonaler Naturgefahrenkarte</div>
-            <div class="fb-kanton-sub">Veraltete (2018) vs. neue (12/2025) Hochwasser-Gefahrenkarte des Kantons SZ</div>
+            <div class="fb-kanton-sub">Stand 2013 (20.12.2013) vs. Nachführung 2020/2021 (Abruf 04.12.2026) – Hochwasser Kanton SZ</div>
             <div class="fb-seg-3">
               <button type="button" class="fb-seg-btn active" id="kBtn2" onclick="setKantonStep(2)">Kanton Aus</button>
               <button type="button" class="fb-seg-btn" id="kBtn0" onclick="setKantonStep(0)">Kanton Alt</button>
@@ -618,9 +675,9 @@
         down: {"tot_ha": 148.96, "bz_ha": 30.06, "by_st": {"erheblich": {"tot_ha": 5.07, "bz_ha": 1.48, "bz_parz": 56}, "mittel": {"tot_ha": 88.03, "bz_ha": 15.06, "bz_parz": 133}, "gering": {"tot_ha": 55.86, "bz_ha": 13.52, "bz_parz": 180}}},
         both: {"tot_ha": 167.43, "bz_ha": 35.0, "by_st": {"erheblich": {"tot_ha": 5.37, "bz_ha": 1.56, "bz_parz": 60}, "mittel": {"tot_ha": 104.4, "bz_ha": 19.77, "bz_parz": 156}, "gering": {"tot_ha": 57.66, "bz_ha": 13.67, "bz_parz": 197}}}
       };
-      const MODAL_STATS = {"tot_beb_bz": 2306, "fehl_bars": [{"label": "mittel → nicht gefährdet (frei)", "n": 57, "ha": 5.66, "col": "#006d2c"}, {"label": "mittel → gering (informativ)", "n": 23, "ha": 3.14, "col": "#74c476"}, {"label": "mittel → Restgefährdung (Hinweis)", "n": 8, "ha": 1.11, "col": "#31a354"}, {"label": "erheblich → gering / Rest / frei", "n": 3, "ha": 0.3, "col": "#1d91c0"}, {"label": "gering → Rest / frei (informativ)", "n": 34, "ha": 4.46, "col": "#a6d96a"}, {"label": "Falsch nicht belastet (Stand 12/2025 höher)", "n": 57, "ha": 7.67, "col": "#f46d43"}, {"label": "Falsch zu tief belastet (höhere Stufe)", "n": 27, "ha": 4.35, "col": "#980043"}], "top_quarters": [{"label": "Freienbach – Grützen", "n": 52, "ha": 4.48}, {"label": "Hurden – Hurden", "n": 12, "ha": 1.13}, {"label": "Pfäffikon SZ – Hurdner Feld", "n": 11, "ha": 1.8}, {"label": "Freienbach – Ried", "n": 8, "ha": 1.27}, {"label": "Freienbach – Langacher", "n": 8, "ha": 0.7}, {"label": "Hurden – Hurdner Feld", "n": 7, "ha": 0.91}, {"label": "Freienbach – Freienbach", "n": 7, "ha": 0.37}, {"label": "Wilen b. Wollerau – Eulen", "n": 6, "ha": 0.47}]};
+      const MODAL_STATS = {"tot_beb_bz": 2306, "fehl_bars": [{"label": "mittel → nicht gefährdet (frei)", "n": 57, "ha": 5.66, "col": "#006d2c"}, {"label": "mittel → gering (informativ)", "n": 23, "ha": 3.14, "col": "#74c476"}, {"label": "mittel → Restgefährdung (Hinweis)", "n": 8, "ha": 1.11, "col": "#31a354"}, {"label": "erheblich → gering / Rest / frei", "n": 3, "ha": 0.3, "col": "#1d91c0"}, {"label": "gering → Rest / frei (informativ)", "n": 34, "ha": 4.46, "col": "#a6d96a"}, {"label": "Falsch nicht belastet (Nachführung 2020/2021 höher)", "n": 57, "ha": 7.67, "col": "#f46d43"}, {"label": "Falsch zu tief belastet (höhere Stufe)", "n": 27, "ha": 4.35, "col": "#980043"}], "top_quarters": [{"label": "Freienbach – Grützen", "n": 52, "ha": 4.48}, {"label": "Hurden – Hurden", "n": 12, "ha": 1.13}, {"label": "Pfäffikon SZ – Hurdner Feld", "n": 11, "ha": 1.8}, {"label": "Freienbach – Ried", "n": 8, "ha": 1.27}, {"label": "Freienbach – Langacher", "n": 8, "ha": 0.7}, {"label": "Hurden – Hurdner Feld", "n": 7, "ha": 0.91}, {"label": "Freienbach – Freienbach", "n": 7, "ha": 0.37}, {"label": "Wilen b. Wollerau – Eulen", "n": 6, "ha": 0.47}], "quote_rows": [{"label": "Relevante Teilfläche (≥ 25 m² & ≥ 5 % der Parzelle)", "m_err": 88, "m_tot": 262, "m_pct": 33.6, "me_err": 91, "me_tot": 317, "me_pct": 28.7, "hl": false}, {"label": "Mind. 25 % der Parzellenfläche betroffen", "m_err": 64, "m_tot": 186, "m_pct": 34.4, "me_err": 65, "me_tot": 200, "me_pct": 32.5, "hl": false}, {"label": "Mind. 50 % (halbe Parzelle) betroffen", "m_err": 57, "m_tot": 141, "m_pct": 40.4, "me_err": 58, "me_tot": 149, "me_pct": 38.9, "hl": false}, {"label": "Mind. 80 % (fast ganze Parzelle) betroffen", "m_err": 55, "m_tot": 125, "m_pct": 44.0, "me_err": 56, "me_tot": 132, "me_pct": 42.4, "hl": true}, {"label": "Direkt am Gebäudegrundriss (≥ 1 m² am Haus)", "m_err": 84, "m_tot": 187, "m_pct": 44.9, "me_err": 84, "me_tot": 196, "me_pct": 42.9, "hl": false}]};
       const GRUETZEN_BOUNDS = [[47.19924469937028, 8.755110952631306], [47.205799473585266, 8.769709761646654]];
-      const SOURCES_HTML = "Quellen: Gefahrenkarten (alt 2018 & neu 04.12.2025): Amt für Wald und Natur (AWN), Kanton Schwyz (Open Data-Lizenz Kanton SZ v2018-12-05; neu via geodienste.ch) | Gemeinde-Vorlage: Synoptische Darstellung Gefahrenkarte/-zonen (R+K, Stand 2019/2020, GV 11.12.2026)<br>Kataster & Nutzungsplanung: Amt für Geoinformation, Kanton Schwyz | Gemeindegrenze & Basemap: © swisstopo | Bearbeitung & Vergleich: Eigene Modifikation/Auswertung (Weitergabe unter Open Data-Lizenz Kanton SZ)";
+      const SOURCES_HTML = "Quellen: Gefahrenkarten (alt: Stand 20.12.2013; aktuell: Nachführung 2020/2021, Abruf 04.12.2026 via geodienste.ch): Amt für Wald und Natur (AWN), Kanton Schwyz (Open Data-Lizenz Kanton SZ v2018-12-05) | Gemeinde-Vorlage: Gemeinde Freienbach, Synoptische Darstellung Gefahrenkarte/-zonen (R+K, Stand 2019/2020, GV 11.12.2026)<br>Kataster & Nutzungsplanung: Amt für Geoinformation, Kanton Schwyz | Gemeindegrenze & Basemap: © swisstopo | Bearbeitung & Vergleich: Eigene Modifikation/Auswertung (Weitergabe unter Open Data-Lizenz Kanton SZ)";
 
       const STUFE_FARBEN = {
         "erheblich": "#e31a1c",
@@ -730,9 +787,9 @@
           }
           if (p.kat === 'In Gemeinde-Vorlage unterschätzt (neu: mittel / gering / Rest)' || p.kat === 'In Gemeinde-Vorlage unterschätzt (neu: erheblich / rot)') {
             if (p.vg === 'nicht gefährdet') {
-              return { label: 'Falsch nicht belastet (Stand 12/2025 gefährdet)', color: '#f46d43' };
+              return { label: 'Falsch nicht belastet (Nachführung 2020/2021 gefährdet)', color: '#f46d43' };
             }
-            return { label: 'Falsch zu tief belastet (höhere Stufe 12/2025)', color: '#980043' };
+            return { label: 'Falsch zu tief belastet (höhere Stufe 2020/2021)', color: '#980043' };
           }
           return null;
         }
@@ -746,7 +803,7 @@
           '<b>Parzelle Nr. ' + escHtml(p.n) + '</b> (' + escHtml(p.o) + ' – ' + escHtml(p.f) + ')<br>' +
           zoneTag + '<br>' +
           'Vorlage (max): <b>' + escHtml(fmtRotInfo(p.vg, p.vg_nr, p.v_rm2, p.v_rp)) + '</b><br>' +
-          'Stand 12/2025 (max): <b>' + escHtml(fmtRotInfo(p.ns, p.ns_nr, p.n_rm2, p.n_rp)) + '</b>';
+          'Nachführung 2020/2021 (max): <b>' + escHtml(fmtRotInfo(p.ns, p.ns_nr, p.n_rm2, p.n_rp)) + '</b>';
         layer.bindTooltip(tooltipHtml, { sticky: true, direction: 'top', opacity: 0.96 });
 
         let linksHtml = '';
@@ -771,8 +828,8 @@
           '<tr><td>Nutzungszone:</td><td>' + zoneTag + ' (Gebäude: ' + p.gm2 + ' m²)</td></tr>' +
           '<tr><td>Gemeinde-Vorlage (2020):</td><td><b>' + escHtml(fmtRotInfo(p.vg, p.vg_nr, p.v_rm2, p.v_rp)) + '</b></td></tr>' +
           '<tr><td>Alternativ (nur abstufen):</td><td><b>' + escHtml(altMinText) + '</b></td></tr>' +
-          '<tr><td>Stand 12/2025 (synoptisch):</td><td><b>' + escHtml(fmtRotInfo(p.ns, p.ns_nr, p.n_rm2, p.n_rp)) + '</b></td></tr>' +
-          '<tr><td>Stand 12/2025 (Wasser):</td><td>' + escHtml(p.nh) + '</td></tr>' +
+          '<tr><td>Nachführung 2020/2021 (synoptisch):</td><td><b>' + escHtml(fmtRotInfo(p.ns, p.ns_nr, p.n_rm2, p.n_rp)) + '</b></td></tr>' +
+          '<tr><td>Nachführung 2020/2021 (Wasser):</td><td>' + escHtml(p.nh) + '</td></tr>' +
           '<tr><td>Gebäude neu (≥ 1 m²):</td><td>' + escHtml(p.ng) + '</td></tr>' +
           '<tr><td>Bewertung:</td><td>' + escHtml(p.kat) + '</td></tr>' +
           '</table>' +
@@ -812,7 +869,7 @@
             : (state.hypoSub === 'down' ? HYPO_DOWN_ZONES_DATA : HYPO_ALL_ZONES_DATA);
           const zModeLabel = state.parcelMode === 'vorlage'
             ? 'Vorlage Gemeinde (GV 11.12.2026)'
-            : (state.hypoSub === 'down' ? 'Alternativvorschlag (nur abstufen)' : 'Alternativvorschlag (komplett 12/2025)');
+            : (state.hypoSub === 'down' ? 'Alternativvorschlag (nur abstufen)' : 'Alternativvorschlag (komplett 2020/2021)');
 
           if (zData && zData.features && zData.features.length > 0) {
             L.geoJson(zData, {
@@ -889,7 +946,7 @@
         if (state.kantonStep === 2) return;
 
         const srcData = state.kantonStep === 0 ? ALT_HAZARD_DATA : NEU_HAZARD_DATA;
-        const srcLabel = state.kantonStep === 0 ? 'Kanton Alt (Hochwasser 2018)' : 'Kanton Neu (Hochwasser 12/2025)';
+        const srcLabel = state.kantonStep === 0 ? 'Kanton Alt (Hochwasser Stand 20.12.2013)' : 'Kanton Neu (Hochwasser Nachführung 2020/2021)';
         L.geoJson(srcData, {
           pane: 'pane_hazard',
           style: function(feat) {
@@ -923,7 +980,7 @@
           const zStats = ZONE_STATS[zKey] || { tot_ha: 0, bz_ha: 0, by_st: {} };
           const titlePrefix = state.parcelMode === 'vorlage'
             ? 'Vorlage Gemeinde (alle Zonen)'
-            : (state.hypoSub === 'down' ? 'Alternativ (nur abstufen, alle Zonen)' : 'Alternativ (komplett 12/2025, alle Zonen)');
+            : (state.hypoSub === 'down' ? 'Alternativ (nur abstufen, alle Zonen)' : 'Alternativ (komplett 2020/2021, alle Zonen)');
           html += '<div class="fb-leg-title">' + titlePrefix + ' – ' + zStats.tot_ha.toFixed(2) + ' ha (Bauzone: ' + zStats.bz_ha.toFixed(2) + ' ha)</div>';
           const orderedSt = ['erheblich', 'mittel', 'gering'];
           orderedSt.forEach(st => {
@@ -955,8 +1012,8 @@
             orderedKeys = [
               'Zu hoch belastet (ab «mittel» ÖREB-entlastet)',
               'Zu hoch belastet (übrige Abstufungen)',
-              'Falsch nicht belastet (Stand 12/2025 gefährdet)',
-              'Falsch zu tief belastet (höhere Stufe 12/2025)'
+              'Falsch nicht belastet (Nachführung 2020/2021 gefährdet)',
+              'Falsch zu tief belastet (höhere Stufe 2020/2021)'
             ];
           }
           html += '<div class="fb-leg-title">' + modeTitle + '</div>';
@@ -973,7 +1030,7 @@
         }
 
         if (state.kantonStep !== 2) {
-          const kTitle = state.kantonStep === 0 ? 'Hinterlegt: Kanton Alt (Hochwasser 2018)' : 'Hinterlegt: Kanton Neu (Hochwasser 12/2025)';
+          const kTitle = state.kantonStep === 0 ? 'Hinterlegt: Kanton Alt (Hochwasser Stand 20.12.2013)' : 'Hinterlegt: Kanton Neu (Hochwasser Nachführung 2020/2021)';
           html += '<hr class="fb-leg-sep"><div class="fb-leg-title">' + kTitle + '</div>';
           const stOrder = state.kantonStep === 0
             ? ['erheblich', 'mittel', 'gering', 'Restgefährdung', 'Gefahrenhinweis']
@@ -1059,10 +1116,10 @@
         const cmpRows = [
           { lbl: 'Vorlage Gemeinde – mittel', n: ZONE_STATS.vorlage.by_st.mittel ? ZONE_STATS.vorlage.by_st.mittel.bz_parz : 0, ha: ZONE_STATS.vorlage.by_st.mittel ? ZONE_STATS.vorlage.by_st.mittel.bz_ha : 0, col: '#2b83ba' },
           { lbl: 'Alternativ (nur abstufen) – mittel', n: ZONE_STATS.down.by_st.mittel ? ZONE_STATS.down.by_st.mittel.bz_parz : 0, ha: ZONE_STATS.down.by_st.mittel ? ZONE_STATS.down.by_st.mittel.bz_ha : 0, col: '#1d91c0' },
-          { lbl: 'Alternativ (komplett 12/2025) – mittel', n: ZONE_STATS.both.by_st.mittel ? ZONE_STATS.both.by_st.mittel.bz_parz : 0, ha: ZONE_STATS.both.by_st.mittel ? ZONE_STATS.both.by_st.mittel.bz_ha : 0, col: '#74a9cf' },
+          { lbl: 'Alternativ (komplett 2020/2021) – mittel', n: ZONE_STATS.both.by_st.mittel ? ZONE_STATS.both.by_st.mittel.bz_parz : 0, ha: ZONE_STATS.both.by_st.mittel ? ZONE_STATS.both.by_st.mittel.bz_ha : 0, col: '#74a9cf' },
           { lbl: 'Vorlage Gemeinde – gering', n: ZONE_STATS.vorlage.by_st.gering ? ZONE_STATS.vorlage.by_st.gering.bz_parz : 0, ha: ZONE_STATS.vorlage.by_st.gering ? ZONE_STATS.vorlage.by_st.gering.bz_ha : 0, col: '#eab308' },
           { lbl: 'Alternativ (nur abstufen) – gering', n: ZONE_STATS.down.by_st.gering ? ZONE_STATS.down.by_st.gering.bz_parz : 0, ha: ZONE_STATS.down.by_st.gering ? ZONE_STATS.down.by_st.gering.bz_ha : 0, col: '#facc15' },
-          { lbl: 'Alternativ (komplett 12/2025) – gering', n: ZONE_STATS.both.by_st.gering ? ZONE_STATS.both.by_st.gering.bz_parz : 0, ha: ZONE_STATS.both.by_st.gering ? ZONE_STATS.both.by_st.gering.bz_ha : 0, col: '#fde047' },
+          { lbl: 'Alternativ (komplett 2020/2021) – gering', n: ZONE_STATS.both.by_st.gering ? ZONE_STATS.both.by_st.gering.bz_parz : 0, ha: ZONE_STATS.both.by_st.gering ? ZONE_STATS.both.by_st.gering.bz_ha : 0, col: '#fde047' },
           { lbl: 'Vorlage Gemeinde – erheblich (rot)', n: ZONE_STATS.vorlage.by_st.erheblich ? ZONE_STATS.vorlage.by_st.erheblich.bz_parz : 0, ha: ZONE_STATS.vorlage.by_st.erheblich ? ZONE_STATS.vorlage.by_st.erheblich.bz_ha : 0, col: '#e31a1c' },
           { lbl: 'Alternativ (nur abstufen) – erheblich', n: ZONE_STATS.down.by_st.erheblich ? ZONE_STATS.down.by_st.erheblich.bz_parz : 0, ha: ZONE_STATS.down.by_st.erheblich ? ZONE_STATS.down.by_st.erheblich.bz_ha : 0, col: '#fb6a4a' }
         ];
@@ -1082,6 +1139,43 @@
             '<div class="fb-bar-track"><div class="fb-bar-fill" style="width:' + pct + '%;background:#238b45"></div></div>' +
             '<span class="fb-bar-val">' + q.n + ' Parz. (' + q.ha.toFixed(2) + ' ha)</span></div>';
         });
+
+        if (MODAL_STATS.quote_rows && MODAL_STATS.quote_rows.length > 0) {
+          const rRel = MODAL_STATS.quote_rows[0];
+          const r80 = MODAL_STATS.quote_rows.find(r => r.hl) || MODAL_STATS.quote_rows[MODAL_STATS.quote_rows.length - 1];
+          const rGeb = MODAL_STATS.quote_rows[MODAL_STATS.quote_rows.length - 1];
+          html += '<div class="fb-stat-h">4. Herleitung der Fehlerquote (bebaute Bauland-Parzellen, ohne Landwirtschaft)</div>';
+          html += '<div class="fb-stat-intro">' +
+            'Von total <b>' + MODAL_STATS.tot_beb_bz + '</b> bebauten Bauland-Parzellen in Freienbach schränkt die Gemeinde-Vorlage insgesamt <b>' +
+            rRel.me_tot + ' Parzellen</b> ÖREB-relevant ein (Blau = «mittel», Rot = «erheblich»). ' +
+            'Die Tabelle zeigt je Betroffenheitsgrad, wie viele dieser Parzellen gemäss aktueller kantonaler Gefahrenkarte (Nachführung 2020/2021) ' +
+            'gar nicht mehr relevant gefährdet sind (nur noch gering, Restgefährdung oder ganz frei):' +
+            '</div>';
+          html += '<table class="fb-quote-tbl"><thead><tr>' +
+            '<th>Betroffenheit in Gemeinde-Vorlage</th>' +
+            '<th>Nur «mittel» (Blau)<br><span style="font-weight:600;font-size:10.5px">Falsch / Total</span></th>' +
+            '<th>Fehlerquote<br><span style="font-weight:600;font-size:10.5px">nur Blau</span></th>' +
+            '<th>Blau + Rot gesamt<br><span style="font-weight:600;font-size:10.5px">Falsch / Total</span></th>' +
+            '<th>Fehlerquote<br><span style="font-weight:600;font-size:10.5px">Blau + Rot</span></th>' +
+            '</tr></thead><tbody>';
+          MODAL_STATS.quote_rows.forEach(qr => {
+            html += '<tr class="' + (qr.hl ? 'fb-row-hl' : '') + '">' +
+              '<td>' + escHtml(qr.label) + '</td>' +
+              '<td>' + qr.m_err + ' von ' + qr.m_tot + '</td>' +
+              '<td><span class="fb-pct-badge">' + qr.m_pct.toFixed(1) + ' %</span></td>' +
+              '<td>' + qr.me_err + ' von ' + qr.me_tot + '</td>' +
+              '<td><span class="fb-pct-badge">' + qr.me_pct.toFixed(1) + ' %</span></td>' +
+              '</tr>';
+          });
+          html += '</tbody></table>';
+          html += '<div class="fb-fazit-box">' +
+            'Fazit: Gemeindeweit werden überhaupt nicht tausende, sondern insgesamt nur <span style="color:#0f172a;font-weight:900">' + rRel.me_tot + '</span> bebaute Bauland-Parzellen relevant eingeschränkt – ' +
+            'und bereits über alle relevanten Flächen ist bei «mittel» (Blau) genau ein Drittel (' + rRel.m_err + ' von ' + rRel.m_tot + ' = ' + rRel.m_pct.toFixed(1) + ' %) wegen der veralteten Grundlage falsch.<br>' +
+            '<span style="color:#0f172a;font-weight:900">Bei den grossflächig blauen Parzellen (mind. 80 % der Parzellenfläche betroffen) sind mit ' +
+            r80.m_err + ' von ' + r80.m_tot + ' Parzellen (' + r80.m_pct.toFixed(1) + ' %) sogar über 4 von 10 Parzellen zu Unrecht als «mittel» (Blau) eingestuft!</span> ' +
+            '(Direkt am Gebäude: ' + rGeb.m_err + ' von ' + rGeb.m_tot + ' = ' + rGeb.m_pct.toFixed(1) + ' %.)' +
+            '</div>';
+        }
 
         body.innerHTML = html;
       }
@@ -1119,7 +1213,7 @@
       };
 
       document.addEventListener('DOMContentLoaded', function() {
-        map = window["map_139072beb3422f8a5b9179a40d3acf02"];
+        map = window["map_6c0c3f43f15986c291378442e9db57ad"];
         if (!map) return;
 
         bgBw = L.tileLayer(
@@ -1166,14 +1260,14 @@
     </script>
     
     
-            <div class="folium-map" id="map_139072beb3422f8a5b9179a40d3acf02" ></div>
+            <div class="folium-map" id="map_6c0c3f43f15986c291378442e9db57ad" ></div>
         
 </body>
 <script>
     
     
-            var map_139072beb3422f8a5b9179a40d3acf02 = L.map(
-                "map_139072beb3422f8a5b9179a40d3acf02",
+            var map_6c0c3f43f15986c291378442e9db57ad = L.map(
+                "map_6c0c3f43f15986c291378442e9db57ad",
                 {
                     center: [47.201222393150914, 8.773130356520902],
                     crs: L.CRS.EPSG3857,
