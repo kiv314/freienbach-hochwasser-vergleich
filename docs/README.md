@@ -9,6 +9,7 @@ Dieser Unterordner (`docs/`) enthält die vollständige, eigenständig lauffähi
 - [`grafiken/`](./grafiken) – 6 hochauflösende Übersichtskarten und Diagramme (`01_…` bis `06_…png`).
 - [`daten/`](./daten) – Auswertungs- und Parzellentabellen im CSV-Format (inkl. ÖREB-Fehlbelastung, Übergangsmatrizen, Quartiervergleich).
 - [`Lizenzen/Open_Data_Lizenz_AWN_SZ.pdf`](./Lizenzen/Open_Data_Lizenz_AWN_SZ.pdf) – Open-Data-Lizenz des Kantons Schwyz (AWN).
+- [`Freienbach,_Berichtigung_Botschaft_V4_final.pdf`](./Freienbach,_Berichtigung_Botschaft_V4_final.pdf) – Begleitdokument / Berichtigung zur Botschaft.
 
 ## Publikation auf GitHub Pages (2 Varianten)
 
