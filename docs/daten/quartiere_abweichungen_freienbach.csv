@@ -1,32 +1,31 @@
 ortschaft,flurname,bebaut_total,bebaut_bauzone,alt_zu_hoch,neu_hochgestuft,mittel_zu_gering_rest_0,mittel_zu_0,alt_gefaehrdet_ha,neu_gefaehrdet_ha,beispiel_strassen,anteil_alt_zu_hoch_pct,anteil_hochgestuft_pct
 Freienbach,Grützen,62,62,52,0,38,23,3.92,0.94,"Etzelblickweg, Grützenstrasse, Kantonsstrasse, Kantonsstrasse, Luziaweg",83.9,0.0
-Hurden,Hurden,67,60,12,0,12,10,5.32,5.2,"Hurdnerstrasse, Seedammstrasse",17.9,0.0
-Pfäffikon SZ,Hurdner Feld,122,120,11,18,8,8,3.61,5.15,"Hafenweg, Hechtweg, Hurdnerwäldlistrasse, Hurdnerwäldlistrasse, Industriestrasse, Marinaweg",9.0,14.8
+Freienbach,Langacher,13,13,9,0,9,8,1.3,0.85,"Etzelblickweg, Kantonsstrasse, Langackerweg, Schwerzistrasse",69.2,0.0
+Pfäffikon SZ,Hurdner Feld,122,120,8,22,8,5,3.61,5.15,"Hafenweg, Hechtweg, Hurdnerwäldlistrasse, Hurdnerwäldlistrasse, Industriestrasse, Marinaweg",6.6,18.0
 Freienbach,Ried,12,12,8,3,8,0,1.36,0.93,"Bodmerweg, Ufenaustrasse",66.7,25.0
-Hurden,Hurdner Feld,45,43,8,1,8,7,1.19,0.73,"Inselweg, Seedammstrasse, Seefeldweg",17.8,2.2
-Freienbach,Langacher,13,13,8,0,8,7,1.3,0.85,"Etzelblickweg, Kantonsstrasse, Langackerweg, Schwerzistrasse",61.5,0.0
-Freienbach,Freienbach,220,208,7,8,0,0,3.76,3.35,"Bahnareal Freienbach, Breitenstrasse, Deuberrainweg, Erlenmatt",3.2,3.6
-Wilen b. Wollerau,Eulen,113,108,6,2,4,0,3.7,3.71,"Eulenbachstrasse, Eulenweg, Haltenweg, Wilenstrasse",5.3,1.8
+Hurden,Hurdner Feld,45,43,7,2,7,1,1.19,0.73,"Inselweg, Seedammstrasse, Seefeldweg",15.6,4.4
+Hurden,Hurden,67,60,7,0,7,2,5.32,5.2,"Hurdnerstrasse, Seedammstrasse",10.4,0.0
+Freienbach,Freienbach,220,208,6,11,0,0,3.76,3.35,"Bahnareal Freienbach, Breitenstrasse, Deuberrainweg, Erlenmatt",2.7,5.0
+Wilen b. Wollerau,Eulen,113,108,6,5,2,0,3.7,3.71,"Eulenbachstrasse, Eulenweg, Haltenweg, Wilenstrasse",5.3,4.4
 Pfäffikon SZ,Pfäffikon,66,63,4,4,0,0,20.25,14.38,"Bahnhofstrasse, Bahnweg, Churerstrasse, Churerstrasse, Poststrasse",6.1,6.1
-Bäch SZ,Bäch,135,130,2,16,0,0,4.61,4.58,"Bahnweg, Bächaustrasse, Bächmatt, Haabweg",1.5,11.9
-Pfäffikon SZ,Riedbrunnen,74,74,2,4,1,1,0.38,0.36,"Churerstrasse, Eichholzstrasse, Rainstrasse, Rietbrunnen",2.7,5.4
+Bäch SZ,Bäch,135,130,2,17,0,0,4.61,4.58,"Bahnweg, Bächaustrasse, Bächmatt, Haabweg",1.5,12.6
+Pfäffikon SZ,Riedbrunnen,74,74,2,4,1,0,0.38,0.36,"Churerstrasse, Eichholzstrasse, Rainstrasse, Rietbrunnen",2.7,5.4
+Freienbach,Schwerzi,7,7,2,1,1,0,4.56,1.84,"Schwerzistrasse, Wolleraustrasse",28.6,14.3
 Pfäffikon SZ,Oberdorf,16,16,2,1,0,0,0.7,0.41,"Etzelstrasse, Oberdorfstrasse, Römerrain",12.5,6.2
 Pfäffikon SZ,Luegeten,18,0,2,0,0,0,0.72,0.4,"Etzelstrasse, Schwändistrasse, Stollenweg, Wannenweid",11.1,0.0
-Pfäffikon SZ,Roggenacher,79,79,2,0,2,2,0.23,0.22,"Eichenstrasse, Sonnenhof, Hinterhofstrasse, Roggenacker, Schindellegistrasse",2.5,0.0
 Bäch SZ,Usserbäch,70,56,1,6,1,0,2.44,2.67,"Am Wasser, Am Wasser, Walenseeliweg, Bahnweg, Bächaustrasse",1.4,8.6
-Freienbach,Schwerzi,7,7,1,1,0,0,4.56,1.84,"Schwerzistrasse, Wolleraustrasse",14.3,14.3
-Freienbach,Eichholz,4,3,1,0,1,0,2.22,1.35,"Schwerzistrasse, Waldeggstrasse",25.0,0.0
+Freienbach,Eichholz,4,3,1,0,0,0,2.22,1.35,"Schwerzistrasse, Waldeggstrasse",25.0,0.0
 Freienbach,Leutschen,49,47,1,0,0,0,2.87,1.46,"Blumenweg, Gehrenstrasse, Leutschenrain, Leutschenstrasse",2.0,0.0
 Freienbach,Pfarrmatten,4,3,1,0,0,0,0.28,0.0,"Bodmerweg, Pfarrmatte",25.0,0.0
 Freienbach,Waldegg,1,0,1,0,1,1,0.83,0.62,,100.0,0.0
-Pfäffikon SZ,Hof,97,97,1,0,1,0,0.62,0.63,"Berghalde, Hinterhofstrasse, Hofacker, Hofmatt",1.0,0.0
-Pfäffikon SZ,Hurdner Wäldli,6,6,1,0,1,0,0.14,0.15,"Churerstrasse, Hurdnerwäldlistrasse",16.7,0.0
-Pfäffikon SZ,Schwändi,16,0,1,0,1,1,17.94,16.01,"Kellerweg, Pilgerweg, Schwändistrasse",6.2,0.0
-Bäch SZ,Bächau,60,53,0,12,0,0,4.27,4.45,"Bächaustrasse, Bächaustrasse, Werkstrasse, Hörnliweg, Schützenweg",0.0,20.0
-Bäch SZ,Hörndli,10,10,0,4,0,0,0.42,0.62,Hörnliweg,0.0,40.0
-Freienbach,Schilf,7,7,0,3,0,0,0.37,0.37,"Im Schilf, Steinhaabe",0.0,42.9
+Pfäffikon SZ,Schwändi,16,0,1,0,1,0,17.94,16.01,"Kellerweg, Pilgerweg, Schwändistrasse",6.2,0.0
+Pfäffikon SZ,Tal,12,1,1,0,1,0,2.19,2.31,"Talbachweg, Talstrasse, Talweg",8.3,0.0
+Bäch SZ,Bächau,60,53,0,15,0,0,4.27,4.45,"Bächaustrasse, Bächaustrasse, Werkstrasse, Hörnliweg, Schützenweg",0.0,25.0
+Bäch SZ,Hörndli,10,10,0,5,0,0,0.42,0.62,Hörnliweg,0.0,50.0
+Freienbach,Schilf,7,7,0,4,0,0,0.37,0.37,"Im Schilf, Steinhaabe",0.0,57.1
 Wilen b. Wollerau,Schlöffli,79,77,0,3,0,0,0.68,0.54,"Haslenstrasse, Husmattweg, Schlyffistrasse, Schlöfflistrasse",0.0,3.8
 Freienbach,Staldenmatt,2,1,0,1,0,0,0.12,0.07,Waldeggstrasse,0.0,50.0
+Pfäffikon SZ,Bächerwisli,4,4,0,1,0,0,0.0,0.02,Churerstrasse,0.0,25.0
 Pfäffikon SZ,Felsenburgmatten,19,19,0,1,0,0,0.24,0.31,"Felsenstrasse, Mühlematte, Schindellegistrasse, Sonnhalde, Summelenweg",0.0,5.3
 Pfäffikon SZ,Rösslimatt,21,21,0,1,0,0,0.0,0.01,"Etzelstrasse, Etzelstrasse, Schindellegistrasse, Hergishalten, Hofstrasse",0.0,4.8
 Wilen b. Wollerau,Fälmis,126,115,0,1,0,0,0.1,0.11,"Bergweg, Eulenweg, Fällmisstrasse, Fällmisstrasse, Hungerstrasse",0.0,0.8
@@ -62,7 +61,6 @@ Pfäffikon SZ,Breiten,13,13,0,0,0,0,0.0,0.0,"Alte Landstrasse, Churerstrasse, Ch
 Pfäffikon SZ,Brüel,2,2,0,0,0,0,0.0,0.0,"Churerstrasse, Churerstrasse, Unterdorfstrasse",0.0,0.0
 Pfäffikon SZ,Buechberg,2,0,0,0,0,0,0.0,0.0,Etzelstrasse,0.0,0.0
 Pfäffikon SZ,Buechwald,9,8,0,0,0,0,0.05,0.05,"Etzelstrasse, Im Gräfli",0.0,0.0
-Pfäffikon SZ,Bächerwisli,4,4,0,0,0,0,0.0,0.02,Churerstrasse,0.0,0.0
 Pfäffikon SZ,Drei Eidgenossen,2,1,0,0,0,0,0.0,0.0,3-Eidgenossen,0.0,0.0
 Pfäffikon SZ,Driesbüel,97,97,0,0,0,0,0.14,0.1,"Bachtelstrasse, Birchweidweg, Driesbüelstrasse, Driesbüelstrasse, Hüöblibachstrasse",0.0,0.0
 Pfäffikon SZ,Eichholz,58,58,0,0,0,0,0.0,0.0,"Eichenstrasse, Sonnenhof, Sonnenpark",0.0,0.0
@@ -73,7 +71,9 @@ Pfäffikon SZ,Fuchsberg,1,0,0,0,0,0,0.0,0.0,Schindellegistrasse,0.0,0.0
 Pfäffikon SZ,Gwatt,18,18,0,0,0,0,0.13,0.14,"Churerstrasse, Gwattstrasse, Schützenstrasse",0.0,0.0
 Pfäffikon SZ,Halten,25,19,0,0,0,0,0.57,0.57,"Schindellegistrasse, Staldenbachstrasse, Summelenweg, Wilhelmshof",0.0,0.0
 Pfäffikon SZ,Hergishalten,11,11,0,0,0,0,0.0,0.0,Hergishalten,0.0,0.0
+Pfäffikon SZ,Hof,97,97,0,0,0,0,0.62,0.63,"Berghalde, Hinterhofstrasse, Hofacker, Hofmatt",0.0,0.0
 Pfäffikon SZ,Hueb,10,10,0,0,0,0,0.0,0.15,"Churerstrasse, Etzelstrasse, Huobstrasse, Rebstockstrasse",0.0,0.0
+Pfäffikon SZ,Hurdner Wäldli,6,6,0,0,0,0,0.14,0.15,"Churerstrasse, Hurdnerwäldlistrasse",0.0,0.0
 Pfäffikon SZ,Hüebli,31,31,0,0,0,0,0.27,0.12,"Etzelstrasse, Hüöbli, Hüöblibachstrasse, Ringstrasse",0.0,0.0
 Pfäffikon SZ,Joch,3,0,0,0,0,0,0.0,0.0,Talstrasse,0.0,0.0
 Pfäffikon SZ,Lööliwald,10,6,0,0,0,0,0.0,0.02,"Churerstrasse, Talstrasse, Waldeggstrasse",0.0,0.0
@@ -81,6 +81,7 @@ Pfäffikon SZ,Lützelau,1,0,0,0,0,0,2.35,2.51,Lützelau,0.0,0.0
 Pfäffikon SZ,Mettlen,5,0,0,0,0,0,0.0,0.0,Etzelstrasse,0.0,0.0
 Pfäffikon SZ,Oberwacht,10,4,0,0,0,0,0.15,0.17,Oberwacht,0.0,0.0
 Pfäffikon SZ,Rain,40,40,0,0,0,0,0.0,0.0,"Eichholzstrasse, Rainstrasse",0.0,0.0
+Pfäffikon SZ,Roggenacher,79,79,0,0,0,0,0.23,0.22,"Eichenstrasse, Sonnenhof, Hinterhofstrasse, Roggenacker, Schindellegistrasse",0.0,0.0
 Pfäffikon SZ,Römerrain,2,0,0,0,0,0,0.07,0.07,Römerrain,0.0,0.0
 Pfäffikon SZ,Staldenmatt,1,0,0,0,0,0,0.45,0.45,Wilerweidstrasse,0.0,0.0
 Pfäffikon SZ,Steinfabrik,2,0,0,0,0,0,5.75,4.58,"Rathausweg, Unterdorfstrasse",0.0,0.0
@@ -88,7 +89,6 @@ Pfäffikon SZ,Stofel,1,0,0,0,0,0,0.0,0.0,Schwändistrasse,0.0,0.0
 Pfäffikon SZ,Stollen,1,0,0,0,0,0,0.0,0.0,,0.0,0.0
 Pfäffikon SZ,Stäg,9,9,0,0,0,0,0.0,0.0,"Schützenstrasse, Stegstrasse",0.0,0.0
 Pfäffikon SZ,Sumelen,3,0,0,0,0,0,0.73,0.78,Summelenweg,0.0,0.0
-Pfäffikon SZ,Tal,12,1,0,0,0,0,2.19,2.31,"Talbachweg, Talstrasse, Talweg",0.0,0.0
 Pfäffikon SZ,Talweid,1,0,0,0,0,0,0.0,0.01,Stollenweg,0.0,0.0
 Pfäffikon SZ,Ufnau,1,0,0,0,0,0,3.16,3.43,Ufenau,0.0,0.0
 Pfäffikon SZ,Unterdorf,9,9,0,0,0,0,1.35,1.0,"Rathausweg, Unterdorfstrasse",0.0,0.0
